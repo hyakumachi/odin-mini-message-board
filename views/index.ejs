@@ -1,0 +1,9 @@
+<html>
+    <body>
+        <ul>
+        <% messages.forEach((messages) => { %>
+            <%- include('messages', {text: text, user: user, added: added}) %>
+        <% }) %>
+        </ul>
+    </body>
+</html>
