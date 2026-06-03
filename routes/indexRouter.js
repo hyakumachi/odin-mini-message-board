@@ -14,4 +14,8 @@ const messages = [
   },
 ];
 
-module.exports = indexRouter
+indexRouter.get("/", (req, res) => {
+  res.render("index", {title: "Mini messageboard", messages: messages})
+})
+
+module.exports = { indexRouter, messages }
