@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Message - Mini Message Board</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>💬 Message Detail</h1>
+        <p>Read the full message</p>
+      </header>
+
+      <div class="message-detail">
+        <div class="detail-header">
+          <div class="detail-user"><%= message.user %></div>
+          <div class="detail-date">
+            Posted on <%= message.added.toLocaleString() %>
+          </div>
+        </div>
+
+        <div class="detail-text"><%= message.text %></div>
+
+        <a href="/" class="back-link">← Back to Messages</a>
+      </div>
+    </div>
+  </body>
+</html>

@@ -18,4 +18,10 @@ indexRouter.get("/", (req, res) => {
   res.render("index", {title: "Mini messageboard", messages: messages})
 })
 
+indexRouter.get("/:messageId", (req, res) => {
+  const { messageId } = req.params;
+  const message = messages[messageId]
+  res.render("messages/message", { message: message });
+});
+
 module.exports = { indexRouter, messages }
